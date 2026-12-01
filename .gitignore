@@ -1,0 +1,6 @@
+# Credenciales
+scripts/.env
+
+# Copias de seguridad
+*.tar.gz
+*.sql
